@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.8.0 (2026-12-19)
+
+- **Harmony** mode for the TALK BOX: your voice plus up to four harmony
+  voices.
+  - **Scale-aware harmonies** follow KEY and SCALE (diatonic thirds, fifths
+    and so on) and keep the singer's own pitch wobble.
+  - Voicings: 3rd up, 5th up, 3rd + 5th, 3rd down, Octaves, Triad + oct and
+    Choir.
+  - **MIDI keys:** the voice sings the chord you hold.
+  - **LEAD** sets the level of your own voice.
+- Tune and Harmony now share one pitch-detection and PSOLA core.
+- Long menu names squeeze to fit instead of being cut off.
+
 ## 0.7.0 (2026-12-19)
 
 - **Tune** mode for the TALK BOX: pitch correction for the voice (mic or
