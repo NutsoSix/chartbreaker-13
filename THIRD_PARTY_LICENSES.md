@@ -17,7 +17,9 @@ License v3; see `LICENSE.txt`. JUCE includes these components, which Chartbreake
 
 - The PolyBLEP oscillators, the TPT/Cytomic state-variable filter, WSOLA time
   stretching (Verhelst & Roelands, 1993) and the phase-locked phase vocoder
-  (Laroche & Dolson, 1999), LPC analysis (autocorrelation + Levinson-Durbin) and
+  (Laroche & Dolson, 1999), LPC analysis (autocorrelation + Levinson-Durbin), YIN pitch detection
+  (de Cheveigné & Kawahara, 2002), TD-PSOLA pitch shifting (Moulines &
+  Charpentier, 1990) and
   the Peterson & Barney (1952) vowel formant values are written from the
   published descriptions. The
   FFT is JUCE's.

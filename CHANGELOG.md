@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.0 (2026-12-19)
+
+- **Tune** mode for the TALK BOX: pitch correction for the voice (mic or
+  LAB sample).
+  - YIN pitch detection plus a pitch-synchronous PSOLA shifter.
+  - **KEY / SCALE** (Chromatic, Major, Minor, Penta, or **MIDI keys**, which
+    follows the notes you hold) and **SPEED** (0 ms is the hard robotic snap;
+    up to 400 ms is natural).
+  - Breaths and consonants pass through.
+- SIBIL is dimmed in the modes that don't use it.
+
 ## 0.6.0 (2026-12-19)
 
 - **FX CHART**: a second tab next to THE CHART with 13 era effect chains
