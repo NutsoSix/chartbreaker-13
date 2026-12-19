@@ -38,6 +38,19 @@ samples inside.
   tempo-synced ping-pong delay and a reverb with an 80s gate.
 - Everything is on one page.
 
+## TALK BOX
+
+The talk box gives you the "tube in the mouth" sound of the funk and G-funk
+leads.
+
+- **Talk box** mode: play the synth and talk or sing into a mic on the input
+  or sidechain. The synth takes on the shape of your mouth while keeping its
+  own pitch. It uses LPC cross-synthesis, and **SIBIL** lets your "s" and "t"
+  sounds through.
+- **Vowel** mode: no mic needed. A formant filter glides through
+  A - E - I - O - U, moved by hand, by the mod wheel, by the LFO or by a
+  "wah-ow" on every note.
+
 ## SAMPLE LAB
 
 ![SAMPLE LAB](docs/sample_lab.png)
@@ -50,7 +63,8 @@ samples inside.
   - normalize, reverse, fades, gain, silence
   - DC fix, mono, trim silence, declick
 - **Time stretch** (25 to 400%, pitch kept) and **pitch shift** (±24 st, length
-  kept) with WSOLA, in Rhythmic or Smooth mode. **Tape speed** (turntable-style)
+  kept). There are three algorithms: Rhythmic and Smooth (WSOLA), and a
+  phase-locked **phase vocoder** for full mixes, chords and big stretches. **Tape speed** (turntable-style)
   and **fit to host BPM** are also there.
 - **Slice** by transient detection, evenly (4/8/16) or by hand. Set loop points
   and a start point.
@@ -63,7 +77,7 @@ samples inside.
 
 ## Download
 
-Get **Chartbreaker13-0.3.0-Windows-Setup.exe** from the
+Get **Chartbreaker13-0.5.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
 The portable zip and the full source are on the same page, each with a `.sha256`
 checksum.
@@ -72,7 +86,7 @@ checksum.
 
 Run the Setup.exe. It installs the VST3 to the folder you choose (default
 `C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
-standalone uses ASIO first. Or unzip `Chartbreaker13-v0.3.0.zip` and copy
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.5.0.zip` and copy
 `VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
 installing, then rescan plugins.
 
@@ -80,7 +94,7 @@ Requirements: Windows 10/11 x64.
 
 ## Source and license
 
-The full source is `Chartbreaker13-0.3.0-source.zip` on the release page, with
+The full source is `Chartbreaker13-0.5.0-source.zip` on the release page, with
 build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
 13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
 in `THIRD_PARTY_LICENSES.md`.

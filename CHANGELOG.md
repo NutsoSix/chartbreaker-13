@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.5.0 (2026-12-19)
+
+- New **TALK BOX** section, the talk box sound:
+  - **Talk box** mode: talk or sing into the input or sidechain and the synth
+    takes on the shape of your mouth. It uses LPC cross-synthesis
+    (Levinson-Durbin) with sibilance pass-through.
+  - **Vowel** mode: an A-E-I-O-U formant filter, no mic needed. It can be
+    moved by hand, by the mod wheel, by the LFO or by a per-note envelope.
+- The patch description now appears as a tooltip on each chart row. The voice
+  counter moved to the header.
+- This release also includes the 0.4.0 phase vocoder, which was not released
+  on its own.
+
+## 0.4.0 (2026-12-19, not released separately)
+
+- New **Phase vocoder** mode for STRETCH, PITCH SHIFT and FIT TO HOST BPM: an
+  FFT phase vocoder with identity phase locking (Laroche & Dolson). Transients
+  reset the phases, and the stereo channels share their phase processing.
+  It works best on full mixes, chords and large stretches.
+- The algorithm menu is now Rhythmic / Smooth / Phase vocoder.
+
 ## 0.3.0 (2026-12-19)
 
 - SAMPLE LAB **time stretch** (25 to 400%, pitch kept) and **pitch shift**

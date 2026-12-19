@@ -15,9 +15,12 @@ License v3; see `LICENSE.txt`. JUCE includes these components, which Chartbreake
 
 ## Algorithms and published references (no code copied)
 
-- The PolyBLEP oscillators, the TPT/Cytomic state-variable filter and WSOLA time
-  stretching (Verhelst & Roelands, 1993) are written from the published
-  descriptions.
+- The PolyBLEP oscillators, the TPT/Cytomic state-variable filter, WSOLA time
+  stretching (Verhelst & Roelands, 1993) and the phase-locked phase vocoder
+  (Laroche & Dolson, 1999), LPC analysis (autocorrelation + Levinson-Durbin) and
+  the Peterson & Barney (1952) vowel formant values are written from the
+  published descriptions. The
+  FFT is JUCE's.
 - The supersaw detune and mix curves follow Adam Szabo's published analysis,
   *How to Emulate the Super Saw* (2010).
 
