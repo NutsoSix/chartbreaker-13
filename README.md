@@ -38,6 +38,18 @@ samples inside.
   tempo-synced ping-pong delay and a reverb with an 80s gate.
 - Everything is on one page.
 
+## FX CHART
+
+![FX CHART](docs/fx_chart.png)
+
+A second tab of **13 era effect chains from 1980 to 2010**, for any patch:
+Tape Slap & Plate, BBD Chorus Wash, Gated Drum Room, Digital Ping-Pong,
+Robot Vocoder, 12-Bit Sampler Grit, Phaser Swirl, Talk Box Funk, Dub Echo
+Chamber, Big-Beat Crunch, Trance Hall Gate, Sidechain Pump and Festival Wash.
+One click changes the effect rack and keeps your sound. Two modules are new
+for these chains: a six-stage **PHASER** and **DYNAMICS**, a one-knob
+compressor plus a tempo-synced **PUMP** that locks to your DAW's bar.
+
 ## TALK BOX
 
 The talk box gives you the "tube in the mouth" sound of the funk and G-funk
@@ -47,6 +59,13 @@ leads.
   or sidechain. The synth takes on the shape of your mouth while keeping its
   own pitch. It uses LPC cross-synthesis, and **SIBIL** lets your "s" and "t"
   sounds through.
+- **Vocoder** mode: a classic channel vocoder for the robot voice. It has 12
+  to 32 bands, **SHIFT** for formant shifting and **REACT** for the envelope
+  speed.
+- **VOICE**: either your mic or the SAMPLE LAB sample does the talking. Load
+  a vocal or speech sample, play chords, and the synth speaks it with no mic.
+  Since the Sample oscillator is part of the synth, a sample can also be the
+  sound that gets vocoded.
 - **Vowel** mode: no mic needed. A formant filter glides through
   A - E - I - O - U, moved by hand, by the mod wheel, by the LFO or by a
   "wah-ow" on every note.
@@ -77,7 +96,7 @@ leads.
 
 ## Download
 
-Get **Chartbreaker13-0.5.0-Windows-Setup.exe** from the
+Get **Chartbreaker13-0.6.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
 The portable zip and the full source are on the same page, each with a `.sha256`
 checksum.
@@ -86,7 +105,7 @@ checksum.
 
 Run the Setup.exe. It installs the VST3 to the folder you choose (default
 `C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
-standalone uses ASIO first. Or unzip `Chartbreaker13-v0.5.0.zip` and copy
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.6.0.zip` and copy
 `VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
 installing, then rescan plugins.
 
@@ -94,7 +113,7 @@ Requirements: Windows 10/11 x64.
 
 ## Source and license
 
-The full source is `Chartbreaker13-0.5.0-source.zip` on the release page, with
+The full source is `Chartbreaker13-0.6.0-source.zip` on the release page, with
 build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
 13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
 in `THIRD_PARTY_LICENSES.md`.

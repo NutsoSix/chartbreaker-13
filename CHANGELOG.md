@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.6.0 (2026-12-19)
+
+- **FX CHART**: a second tab next to THE CHART with 13 era effect chains
+  (1980-2010), from Tape Slap & Plate to Festival Wash. One click puts a
+  chain on any patch and keeps the sound. The active chain shows in the
+  header and is saved with the project.
+- New **PHASER**: six-stage, with resonance.
+- New **DYNAMICS**: a one-knob compressor and a tempo-synced PUMP
+  (1/2, 1/4, 1/8) that locks to the host bar.
+- The VOICE section moved next to the FILTER.
+
+- **Vocoder** mode for the TALK BOX: a classic channel vocoder with 12, 16, 24
+  or 32 bands (4th-order band-passes) and carrier levelling. **SHIFT** moves
+  the formants by up to 12 semitones, and **REACT** sets the envelope speed
+  from 2 to 200 ms. Sibilance passes through, and there is no latency.
+- **VOICE** setting (Input / Sample) for Talk box and Vocoder: the SAMPLE LAB
+  sample can do the talking, so no mic is needed. It restarts at each phrase
+  and follows START and LOOP. The synth, including the Sample oscillator,
+  is the carrier.
+- In Vowel mode the TALK BOX shows the vowel controls. In the other modes it
+  shows VOICE / BANDS / SHIFT / REACT.
+
 ## 0.5.0 (2026-12-19)
 
 - New **TALK BOX** section, the talk box sound:
