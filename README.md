@@ -1,0 +1,89 @@
+# Chartbreaker 13
+
+<img src="docs/icon.png" width="96" alt="Chartbreaker 13 icon">
+
+**The hit-sound synth.** Chartbreaker 13 is a 16-voice Windows instrument (VST3
+and a standalone app) with 13 original patches for the signature synth sounds
+behind the hits of 1980 to 2010. It also has a built-in **SAMPLE LAB**, so you
+can record records, chop them and play them.
+
+![Chartbreaker 13](docs/screenshot.png)
+
+## The chart
+
+| # | Year | Patch | Sound |
+|---|------|-------|-------|
+| 1 | 1980 | Saw Brass Stab | Analog polysynth |
+| 2 | 1982 | String Machine Pad | DCO poly + BBD chorus |
+| 3 | 1983 | FM Tine E.Piano | 6-operator digital FM |
+| 4 | 1985 | Gated Tom Drop | Drum synth + gated room |
+| 5 | 1986 | Orchestra Hit | 8-bit digital sampler |
+| 6 | 1987 | Digital Bell Pad | Linear-arithmetic synth |
+| 7 | 1988 | 808 Boom | Analog drum machine |
+| 8 | 1990 | House Organ Bass | Digital workstation |
+| 9 | 1991 | Hoover Rave | Rave PWM synth |
+| 10 | 1993 | G-Funk Whistle | Portamento mono lead |
+| 11 | 1999 | Trance Supersaw | Virtual analog |
+| 12 | 2007 | Electro Saw Bass | Distorted mono bass |
+| 13 | 2010 | Anthem Chords | Big-room supersaw stack |
+
+Every patch was made from scratch on the synth's own engine. There are no
+samples inside.
+
+- **Oscillators:** PolyBLEP saw, pulse, triangle and sine, a 7-voice supersaw,
+  2-operator FM with an index envelope, and Sample.
+- **Shaping:** a filter (LP24, LP12, BP, HP) with drive, two ADSRs and a delayed
+  LFO. Poly, mono or legato, with glide.
+- **Effects:** an era crusher (bits and sample rate), BBD-style chorus, a
+  tempo-synced ping-pong delay and a reverb with an 80s gate.
+- Everything is on one page.
+
+## SAMPLE LAB
+
+![SAMPLE LAB](docs/sample_lab.png)
+
+- **Record** the input (turntable, line in or the sidechain). There are three
+  modes: Manual, On input (threshold trigger) and On play (follows the
+  transport). Or drop in WAV, AIFF, FLAC, OGG or MP3 files.
+- **Edit** the waveform:
+  - undo/redo, cut, copy, paste, delete, trim
+  - normalize, reverse, fades, gain, silence
+  - DC fix, mono, trim silence, declick
+- **Time stretch** (25 to 400%, pitch kept) and **pitch shift** (±24 st, length
+  kept) with WSOLA, in Rhythmic or Smooth mode. **Tape speed** (turntable-style)
+  and **fit to host BPM** are also there.
+- **Slice** by transient detection, evenly (4/8/16) or by hand. Set loop points
+  and a start point.
+- **Play** it on the Sample oscillator:
+  - **Keys**: pitched around a root key.
+  - **Slices**: one slice per key.
+  - **One-shot**: the original pitch on every key.
+  - Loops can be forward or ping-pong.
+- The sample is saved inside your project.
+
+## Download
+
+Get **Chartbreaker13-0.3.0-Windows-Setup.exe** from the
+[latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
+The portable zip and the full source are on the same page, each with a `.sha256`
+checksum.
+
+## Install
+
+Run the Setup.exe. It installs the VST3 to the folder you choose (default
+`C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.3.0.zip` and copy
+`VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
+installing, then rescan plugins.
+
+Requirements: Windows 10/11 x64.
+
+## Source and license
+
+The full source is `Chartbreaker13-0.3.0-source.zip` on the release page, with
+build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
+13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
+in `THIRD_PARTY_LICENSES.md`.
+
+Chartbreaker 13 is not affiliated with Billboard or with any instrument or
+software maker. Instrument families are named only to describe a sound's style.
