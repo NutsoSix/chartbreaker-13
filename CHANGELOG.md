@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.10.0 (2026-12-19)
+
+- **Vocal chain** mode for the TALK BOX: a complete studio vocal chain.
+  - High-pass, pitch correction, mud cut, de-esser, compressor, saturation,
+    presence and air EQ, and doubling, in that order.
+  - **STYLE**: Pop, R&B, Rap, Rock, Radio, Lo-fi, Hard tune and Ballad.
+  - **COMP** (with automatic make-up), **DE-ESS** (Linkwitz-Riley split,
+    only acts when the top dominates) and **AIR**.
+  - Tuned styles follow the Tune page's KEY and SCALE.
+- Long names in the menus now shrink to fit on one line instead of being cut
+  off.
+
 ## 0.9.0 (2026-12-19)
 
 - **Doubler** mode for the TALK BOX: artificial double tracking.

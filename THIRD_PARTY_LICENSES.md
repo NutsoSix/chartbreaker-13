@@ -21,7 +21,9 @@ License v3; see `LICENSE.txt`. JUCE includes these components, which Chartbreake
   (de Cheveigné & Kawahara, 2002), TD-PSOLA pitch shifting (Moulines &
   Charpentier, 1990) and
   the Peterson & Barney (1952) vowel formant values are written from the
-  published descriptions. The
+  published descriptions, as are the Vocal chain's EQ filters (Robert
+  Bristow-Johnson's *Audio EQ Cookbook* biquads) and its Linkwitz-Riley
+  de-esser crossover. The
   FFT is JUCE's.
 - The supersaw detune and mix curves follow Adam Szabo's published analysis,
   *How to Emulate the Super Saw* (2010).
