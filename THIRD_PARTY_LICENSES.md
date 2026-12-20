@@ -23,7 +23,8 @@ License v3; see `LICENSE.txt`. JUCE includes these components, which Chartbreake
   the Peterson & Barney (1952) vowel formant values are written from the
   published descriptions, as are the Vocal chain's EQ filters (Robert
   Bristow-Johnson's *Audio EQ Cookbook* biquads) and its Linkwitz-Riley
-  de-esser crossover. The
+  de-esser crossover, and the FX rack's feedback-delay-network plate reverb
+  (Jot & Chaigne, 1991). The
   FFT is JUCE's.
 - The supersaw detune and mix curves follow Adam Szabo's published analysis,
   *How to Emulate the Super Saw* (2010).

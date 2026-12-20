@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.0 (2026-12-19)
+
+- **FX rack** mode for the TALK BOX: two creative vocal effect slots in
+  series (FX 1 -> FX 2), one AMT knob each.
+  - 13 effects: Slapback, Throw delay, Ping-pong, Plate, Chorus, Flanger,
+    Octaver, Distortion, Bitcrush, Telephone, Gate chop, Reverse and Robot.
+  - Delays, Gate chop and Reverse lock to the host tempo and beat. Ping-pong,
+    Plate and Chorus come out in stereo.
+  - Only the Octaver adds latency.
+
 ## 0.10.0 (2026-12-19)
 
 - **Vocal chain** mode for the TALK BOX: a complete studio vocal chain.

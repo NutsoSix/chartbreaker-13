@@ -97,6 +97,13 @@ leads.
   - **COMP**, **DE-ESS** and **AIR** for the three things you reach for most.
 
   ![Vocal chain mode](docs/vocal_chain.png)
+- **FX rack** mode: two creative vocal effect slots in series (FX 1, then
+  FX 2), one **AMT** knob each.
+  - 13 effects: Slapback, Throw delay, Ping-pong, Plate, Chorus, Flanger,
+    Octaver, Distortion, Bitcrush, Telephone, Gate chop, Reverse and Robot.
+  - Delays, Gate chop and Reverse lock to the host tempo and beat.
+
+  ![FX rack mode](docs/fx_rack.png)
 - **Vowel** mode: no mic needed. A formant filter glides through
   A - E - I - O - U, moved by hand, by the mod wheel, by the LFO or by a
   "wah-ow" on every note.
@@ -127,7 +134,7 @@ leads.
 
 ## Download
 
-Get **Chartbreaker13-0.10.0-Windows-Setup.exe** from the
+Get **Chartbreaker13-0.11.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
 The portable zip and the full source are on the same page, each with a `.sha256`
 checksum.
@@ -136,7 +143,7 @@ checksum.
 
 Run the Setup.exe. It installs the VST3 to the folder you choose (default
 `C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
-standalone uses ASIO first. Or unzip `Chartbreaker13-v0.10.0.zip` and copy
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.11.0.zip` and copy
 `VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
 installing, then rescan plugins.
 
@@ -144,7 +151,7 @@ Requirements: Windows 10/11 x64.
 
 ## Source and license
 
-The full source is `Chartbreaker13-0.10.0-source.zip` on the release page, with
+The full source is `Chartbreaker13-0.11.0-source.zip` on the release page, with
 build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
 13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
 in `THIRD_PARTY_LICENSES.md`.
