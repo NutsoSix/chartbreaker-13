@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.13.0 (2026-12-19)
+
+- **Stack** (harmony stack) mode for the TALK BOX: layered backing vocals.
+  - Up to four in-key harmony parts (7 voicings: 3rds, 3rd + 5th, Gospel,
+    Octaves, Power 5ths, Choir, Big chorus) or the held MIDI chord.
+  - **LAYERS** 1-4 per part, each with its own detune, wandering timing and
+    stereo place.
+  - KEY / SCALE on the page; WIDTH from the Doubler page, LEAD from the
+    Harmony page.
+
 ## 0.12.0 (2026-12-19)
 
 - **Presets** mode for the TALK BOX: 13 ready-made vocal sounds, 1980 to
