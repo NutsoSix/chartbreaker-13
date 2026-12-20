@@ -1,5 +1,44 @@
 # Changelog
 
+## 0.15.0 (2026-12-19)
+
+- **13 a year**: 13 synth patches, 13 FX chains and 13 vocal presets for every
+  year from 1980 to 2010, on top of the Top 13. That is 416 of each.
+  - THE CHART and FX CHART have a year box (**<** TOP 13 **>**, the mouse
+    wheel, or a menu by decade).
+  - The TALK BOX Presets page has a **YEAR** menu; its PRESET menu lists that
+    year's names.
+  - The DAW program list holds all 416 patches.
+  - Each year's set is the 13 designs nearest that era, re-tuned for the year,
+    with original names.
+- **Real-time stretch** in the Sample oscillator.
+  - **STRETCH** Off / Speed / Sync, **SPEED** 0.25-4x, **BEATS** 1-32.
+  - Keys set the pitch, and the length stays the same on every key.
+  - Sync locks the loop to the host tempo (and to its beat while the
+    transport runs).
+  - Two-grain WSOLA, no latency.
+- **Sample BANK**: 13 slots of recorded samples in the SAMPLE LAB.
+  - Store the LAB sample in a slot, recall a slot into the LAB, or clear it.
+  - All slots are saved with the project.
+- **TALK BOX VOICE** can now be Input, LAB or Slot 1-13.
+- New **CARRIER** (Synth, LAB or Slot 1-13) for Talk box, Vowel and Vocoder.
+  - A recorded sample can be what gets shaped, played at the pitch of the
+    keys.
+  - Voice and carrier can both be samples.
+- Generated envelope times display rounded (no more "445.347 ms").
+- The Gated Drum Room FX chain's gate time is now the intended 260 ms. It was
+  stored out of range and played as 1 s.
+
+## 0.14.0 (2026-12-19)
+
+- **Ad-libs** mode for the TALK BOX: call and response with yourself.
+  - After each phrase, the last word comes back in the gap, starting on the
+    next 1/8 note of the host beat, 1-4 times, quieter each time and on
+    alternating sides.
+  - **STYLE**: Echo, Chipmunk, Deep, Fifth up, Stutter, Reverse, Radio.
+  - **GRAB** 1/8 note to 1 bar, **THROWS** 1-4, **LEVEL**.
+  - No latency.
+
 ## 0.13.0 (2026-12-19)
 
 - **Stack** (harmony stack) mode for the TALK BOX: layered backing vocals.

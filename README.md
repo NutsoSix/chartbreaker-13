@@ -4,7 +4,8 @@
 
 **The hit-sound synth.** Chartbreaker 13 is a 16-voice Windows instrument (VST3
 and a standalone app) with 13 original patches for the signature synth sounds
-behind the hits of 1980 to 2010. It also has a built-in **SAMPLE LAB**, so you
+behind the hits of 1980 to 2010, plus 13 more for every year in between: 416
+patches, 416 effect chains and 416 vocal presets. It also has a built-in **SAMPLE LAB**, so you
 can record records, chop them and play them.
 
 ![Chartbreaker 13](docs/screenshot.png)
@@ -29,6 +30,21 @@ can record records, chop them and play them.
 
 Every patch was made from scratch on the synth's own engine. There are no
 samples inside.
+
+### 13 a year
+
+![Year pages](docs/year_chart.png)
+
+The year box above the list switches between the **TOP 13** above and a page
+for every year from **1980 to 2010**, each with 13 more patches (403 in all).
+- A year's patches are the designs nearest that era, re-tuned for it:
+  - analog drift before 1990
+  - sampler grit around 1986-1992
+  - drive in the 2000s
+  - their own cutoff, decay, detune, chorus and room
+- Every one has its own original name.
+- FX CHART and the TALK BOX vocal presets have the same year pages.
+- Your DAW's program list holds all 416 patches.
 
 - **Oscillators:** PolyBLEP saw, pulse, triangle and sine, a 7-voice supersaw,
   2-operator FM with an index envelope, and Sample.
@@ -120,6 +136,22 @@ leads.
     stereo place.
 
   ![Stack mode](docs/harmony_stack.png)
+- **Ad-libs** mode: call and response with yourself. After each phrase your
+  last word comes back in the gap, on the next 1/8 of the host beat, 1-4
+  times, quieter each time and on alternating sides.
+  - **STYLE**: Echo, Chipmunk, Deep, Fifth up, Stutter, Reverse or Radio.
+  - **GRAB**: 1/8 note to 1 bar.
+
+  ![Ad-libs mode](docs/adlibs.png)
+- **VOICE and CARRIER**: either side can be a recorded sample.
+  - **VOICE** (what talks): your mic, the SAMPLE LAB sample, or any of the 13
+    BANK slots.
+  - **CARRIER** (what gets shaped, in Talk box, Vowel and Vocoder): the
+    synth, the LAB sample or a BANK slot, played at the pitch of your keys.
+  - Sing through a recorded choir, or make one recording speak through
+    another with no mic and no synth.
+
+  ![CARRIER](docs/carrier.png)
 - **Vowel** mode: no mic needed. A formant filter glides through
   A - E - I - O - U, moved by hand, by the mod wheel, by the LFO or by a
   "wah-ow" on every note.
@@ -141,6 +173,14 @@ leads.
   and **fit to host BPM** are also there.
 - **Slice** by transient detection, evenly (4/8/16) or by hand. Set loop points
   and a start point.
+- **BANK**: 13 slots for recorded takes. Store the LAB sample in a slot,
+  recall it, or use it as the TALK BOX voice or carrier. All slots are saved
+  with your project.
+- **Real-time stretch** in the Sample oscillator: **STRETCH** Speed
+  (0.25-4x) or Sync.
+  - Sync locks the loop to **BEATS** at your DAW's tempo.
+  - Keys change the pitch but not the length.
+  - Two-grain WSOLA, no latency.
 - **Play** it on the Sample oscillator:
   - **Keys**: pitched around a root key.
   - **Slices**: one slice per key.
@@ -150,7 +190,7 @@ leads.
 
 ## Download
 
-Get **Chartbreaker13-0.13.0-Windows-Setup.exe** from the
+Get **Chartbreaker13-0.15.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
 The portable zip and the full source are on the same page, each with a `.sha256`
 checksum.
@@ -159,7 +199,7 @@ checksum.
 
 Run the Setup.exe. It installs the VST3 to the folder you choose (default
 `C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
-standalone uses ASIO first. Or unzip `Chartbreaker13-v0.13.0.zip` and copy
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.15.0.zip` and copy
 `VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
 installing, then rescan plugins.
 
@@ -167,7 +207,7 @@ Requirements: Windows 10/11 x64.
 
 ## Source and license
 
-The full source is `Chartbreaker13-0.13.0-source.zip` on the release page, with
+The full source is `Chartbreaker13-0.15.0-source.zip` on the release page, with
 build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
 13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
 in `THIRD_PARTY_LICENSES.md`.
