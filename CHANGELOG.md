@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.0 (2026-12-19)
+
+- **Doubler** mode for the TALK BOX: artificial double tracking.
+  - The lead voice plus 1-4 takes. Each take's delay wanders on its own,
+    which gives natural timing and a few cents of pitch drift, plus small
+    level and tone differences.
+  - **TIGHT** ranges from about 8 ms (polished) to 20+ ms (loose).
+  - **WIDTH** spreads the takes in stereo. The talk box now has a stereo side
+    path into the effects, so the takes stay in place through the delay and
+    reverb.
+  - No latency.
+- LEAD (now called "Lead Level") is shared by Harmony and Doubler.
+
 ## 0.8.0 (2026-12-19)
 
 - **Harmony** mode for the TALK BOX: your voice plus up to four harmony
