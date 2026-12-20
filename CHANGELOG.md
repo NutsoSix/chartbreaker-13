@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.12.0 (2026-12-19)
+
+- **Presets** mode for the TALK BOX: 13 ready-made vocal sounds, 1980 to
+  2010, each a Vocal chain style followed by two FX rack effects.
+  - **FX** scales the effects (0 = the Vocal chain alone, 50% = as designed).
+  - **KEY / SCALE** on the page for the tuned presets.
+  - The TALK BOX header shows the preset's year and name.
+- Menu names that still don't fit end with "..." at a readable size.
+
 ## 0.11.0 (2026-12-19)
 
 - **FX rack** mode for the TALK BOX: two creative vocal effect slots in
