@@ -66,6 +66,24 @@ One click changes the effect rack and keeps your sound. Two modules are new
 for these chains: a six-stage **PHASER** and **DYNAMICS**, a one-knob
 compressor plus a tempo-synced **PUMP** that locks to your DAW's bar.
 
+## REF SYS
+
+**REF SYS** plays the whole output on an ultra-high-end hi-fi rig in a
+listening room: full-range towers near the front wall and ultra-linear amps,
+with no compression and no added distortion. It is a house model, not any one
+product, and the same one as in Aether NAM, SECTOR 3060, MPC 3060 and SECTOR-9.
+
+- **ROOM**: early reflections from the side and back walls (7 to 27 ms).
+- **STAGE**: width with a locked centre; the bass stays narrow.
+- **WALL**: boundary bass from the front wall, 0 to +5 dB at 90 Hz.
+- **MIX**, plus the On switch. Off by default.
+
+It is the last stage, with zero latency, and it is global: patches and FX
+chains leave it alone, so you can play through the whole chart on the same
+speakers.
+
+![REF SYS](docs/ref_sys.png)
+
 ## TALK BOX
 
 The talk box gives you the "tube in the mouth" sound of the funk and G-funk
@@ -190,7 +208,7 @@ leads.
 
 ## Download
 
-Get **Chartbreaker13-0.15.0-Windows-Setup.exe** from the
+Get **Chartbreaker13-0.16.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
 The portable zip and the full source are on the same page, each with a `.sha256`
 checksum.
@@ -199,7 +217,7 @@ checksum.
 
 Run the Setup.exe. It installs the VST3 to the folder you choose (default
 `C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
-standalone uses ASIO first. Or unzip `Chartbreaker13-v0.15.0.zip` and copy
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.16.0.zip` and copy
 `VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
 installing, then rescan plugins.
 
@@ -207,7 +225,7 @@ Requirements: Windows 10/11 x64.
 
 ## Source and license
 
-The full source is `Chartbreaker13-0.15.0-source.zip` on the release page, with
+The full source is `Chartbreaker13-0.16.0-source.zip` on the release page, with
 build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
 13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
 in `THIRD_PARTY_LICENSES.md`.

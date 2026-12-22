@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.16.0 (2026-12-21)
+
+- **REF SYS**: a new section (row 3) that plays the whole output on a
+  reference hi-fi system in a listening room. It is a house model of an
+  ultra-high-end rig, not a measurement of any product: towers with deep
+  extension (18 Hz), +0.6 dB at 180 Hz, -1 dB at 2.8 kHz and +1.5 dB of air
+  from 11 kHz, driven by ultra-linear amps (no compression, no added
+  distortion).
+  - **REF SYS** Off / On, **ROOM** (early reflections, 7 to 27 ms), **STAGE**
+    (width with a locked centre, Side x0.85 to x1.35), **WALL** (0 to +5 dB at
+    90 Hz) and **MIX**.
+  - It is the last stage, after DYNAMICS and VOLUME, with zero latency.
+  - It is global: patches and FX chains leave it alone. Off by default, so
+    older projects sound as before.
+  - It is the same model as Aether NAM 0.15.0's Cab stage and the REF SYS in
+    SECTOR 3060, MPC 3060 and SECTOR-9.
+- Five new host parameters (`refOn`, `refRoom`, `refStage`, `refWall`,
+  `refMix`), after all the existing ones.
+
 ## 0.15.0 (2026-12-19)
 
 - **13 a year**: 13 synth patches, 13 FX chains and 13 vocal presets for every
