@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.16.1 (2026-12-22)
+
+- **Fixed:** file windows (load a sample, export WAV) now belong to the window they were
+  opened from and come to the front. Before, one could open behind the DAW,
+  and the plugin then looked frozen.
+- A second click on the button shows the open file window again.
+- The sound and saved sessions are unchanged.
+
 ## 0.16.0 (2026-12-21)
 
 - **REF SYS**: a new section (row 3) that plays the whole output on a

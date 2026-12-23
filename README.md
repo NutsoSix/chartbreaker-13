@@ -206,9 +206,17 @@ leads.
   - Loops can be forward or ping-pong.
 - The sample is saved inside your project.
 
+## New in 0.16.1: file windows open in front
+
+- **Fixed:** file windows (load a sample, export WAV) now belong to the window they were
+  opened from and come to the front. Before, one could open behind the DAW,
+  and the plugin then looked frozen.
+- A second click on the button shows the open file window again.
+- The sound and saved sessions are unchanged.
+
 ## Download
 
-Get **Chartbreaker13-0.16.0-Windows-Setup.exe** from the
+Get **Chartbreaker13-0.16.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/chartbreaker-13/releases/latest).
 The portable zip and the full source are on the same page, each with a `.sha256`
 checksum.
@@ -217,7 +225,7 @@ checksum.
 
 Run the Setup.exe. It installs the VST3 to the folder you choose (default
 `C:\Program Files\Common Files\VST3`), and optionally the standalone app. The
-standalone uses ASIO first. Or unzip `Chartbreaker13-v0.16.0.zip` and copy
+standalone uses ASIO first. Or unzip `Chartbreaker13-v0.16.1.zip` and copy
 `VST3\Chartbreaker 13.vst3` to your VST3 folder. Close your DAW before
 installing, then rescan plugins.
 
@@ -225,7 +233,7 @@ Requirements: Windows 10/11 x64.
 
 ## Source and license
 
-The full source is `Chartbreaker13-0.16.0-source.zip` on the release page, with
+The full source is `Chartbreaker13-0.16.1-source.zip` on the release page, with
 build steps in `BUILD.md` (JUCE 9.0.1, CMake, Visual Studio 2022). Chartbreaker
 13 is licensed under the **GNU AGPLv3** (see `LICENSE`); third-party notices are
 in `THIRD_PARTY_LICENSES.md`.
